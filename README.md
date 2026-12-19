@@ -13,7 +13,7 @@ Pull Docker Image and Run
 
 ```bash
 docker pull ghcr.io/defendrite/image-analysis-mcp-server:latest
-docker run -e PORT=9002 -p 9002:9002 ghcr.io/defendrite/image-analysis-mcp-server:latest
+docker run -d -e PORT=9002 -p 9002:9002 ghcr.io/defendrite/image-analysis-mcp-server:latest
 ```
 
 Tools :
